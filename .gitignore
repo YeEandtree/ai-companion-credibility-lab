@@ -1,0 +1,5 @@
+*.zip
+*_20*.html
+*_20*.txt
+.agents/
+.codex/
